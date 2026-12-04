@@ -1,0 +1,144 @@
+/*
+ * TaskFlow Design System & Custom Styles
+ * Built on top of Bootstrap 5.3 with clean SaaS spacing, subtle borders,
+ * and accessible color contrast.
+ */
+
+:root {
+  --tf-bg: #f8fafc;
+  --tf-surface: #ffffff;
+  --tf-border: #e2e8f0;
+  --tf-text: #0f172a;
+  --tf-text-muted: #64748b;
+  --tf-primary: #2563eb;
+  --tf-primary-hover: #1d4ed8;
+  --tf-sidebar-width: 248px;
+  --tf-navbar-height: 60px;
+}
+
+body {
+  background-color: var(--tf-bg);
+  color: var(--tf-text);
+  font-family:
+    'Inter',
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    sans-serif;
+  line-height: 1.5;
+}
+
+.tf-app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.tf-body-wrapper {
+  display: flex;
+  flex: 1;
+}
+
+.tf-sidebar {
+  width: var(--tf-sidebar-width);
+  background-color: var(--tf-surface);
+  border-right: 1px solid var(--tf-border);
+  flex-shrink: 0;
+}
+
+.tf-main-content {
+  flex: 1;
+  min-width: 0;
+  padding: 1.5rem;
+}
+
+@media (max-width: 991.98px) {
+  .tf-main-content {
+    padding: 1rem;
+  }
+}
+
+.tf-card {
+  background-color: var(--tf-surface);
+  border: 1px solid var(--tf-border);
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.tf-card-hover {
+  transition:
+    border-color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.tf-card-hover:hover {
+  border-color: #cbd5e1;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+}
+
+.tf-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  padding: 0.625rem 0.875rem;
+  border-radius: 0.5rem;
+  color: #475569;
+  font-weight: 500;
+  text-decoration: none;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.tf-nav-link:hover {
+  background-color: #f1f5f9;
+  color: var(--tf-text);
+}
+
+.tf-nav-link.active {
+  background-color: #eff6ff;
+  color: var(--tf-primary);
+}
+
+/* Priority & Status Badges */
+.badge-priority-high {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+.badge-priority-medium {
+  background-color: #fef3c7;
+  color: #b45309;
+}
+
+.badge-priority-low {
+  background-color: #e0f2fe;
+  color: #0369a1;
+}
+
+.badge-status-completed {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+.badge-status-pending {
+  background-color: #f1f5f9;
+  color: #475569;
+}
+
+.tf-task-completed-title {
+  text-decoration: line-through;
+  color: var(--tf-text-muted);
+}
+
+.tf-stat-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 0.625rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+}

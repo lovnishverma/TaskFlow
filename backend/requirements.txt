@@ -1,0 +1,18 @@
+# Backend Dependencies (pinned for reproducibility)
+# Runtime framework and extensions
+Flask==3.1.0
+Flask-SQLAlchemy==3.1.1
+Flask-Migrate==4.0.7
+Flask-CORS==5.0.0
+SQLAlchemy==2.0.36
+alembic==1.14.0
+marshmallow==3.23.1
+python-dotenv==1.0.1
+
+# Production WSGI server and PostgreSQL driver
+gunicorn==23.0.0
+psycopg2-binary==2.9.10
+
+# Testing, linting, and formatting
+pytest==8.3.4
+ruff==0.8.2
