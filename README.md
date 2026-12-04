@@ -239,6 +239,7 @@ Follow the structured 8-stage curriculum inside [docs/getting-started.md](docs/g
 - [Database Design](docs/database-design.md)
 - [Testing Guide](docs/testing-guide.md)
 - [Docker & Deployment Guide](docs/deployment-guide.md)
+- [Deploying on Render](docs/render-deployment.md)
 - [Troubleshooting](docs/troubleshooting.md)
 - [Glossary](docs/glossary.md)
 

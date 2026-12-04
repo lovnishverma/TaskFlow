@@ -64,6 +64,9 @@ SEED_ON_START=true
 Because the frontend and backend are decoupled, you have two straightforward deployment paths:
 
 ### Option A: Managed PaaS (Render, Railway, or Fly.io)
+For a complete step-by-step Render walkthrough, see [Render Deployment Guide](render-deployment.md).
+
+Summary for any PaaS:
 1. **Provision a PostgreSQL database** on your cloud provider and copy its `DATABASE_URL`.
 2. **Deploy `backend/` as a Web Service**:
    - Build command: `pip install -r requirements.txt`
