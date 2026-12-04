@@ -6,6 +6,16 @@ Rather than squeezing everything into a toy single-file demo, TaskFlow models re
 
 ---
 
+## Live Deployment (Render)
+
+- **Frontend (Vue.js Static Site):** https://taskflow-web-42ue.onrender.com/
+- **Backend (Flask REST API):** https://taskflow-api-jb4z.onrender.com
+- **API Health Check:** https://taskflow-api-jb4z.onrender.com/api/v1/health
+
+> **Note:** Render free-tier web services sleep after 15 minutes of inactivity, so the first API request may take ~30–50 seconds while the backend wakes up.
+
+---
+
 ## Features
 
 - **Dashboard Overview:** Live task totals, pending/completed/overdue counts, completion progress bar, priority breakdown, and quick status toggles.
